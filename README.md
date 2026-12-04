@@ -22,6 +22,7 @@ The website includes a homepage with an image carousel, a pizza menu, a special 
 - Special offers section
 - Modal window with a demonstration order form
 - Custom CSS styling and hover effects
+- Improved accessibility through semantic HTML, Aria attributes and descriptive image alternatives.
 
 ## Pages
 
