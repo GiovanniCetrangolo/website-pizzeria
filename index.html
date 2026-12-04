@@ -23,7 +23,7 @@
     <header>
       <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">Pizzeria Sasà</a>
+          <a class="navbar-brand" href="index.html">Pizzeria Sasà</a>
           <button
             class="navbar-toggler"
             type="button"
@@ -31,7 +31,7 @@
             data-bs-target="#navbarSupportedContent"
             aria-controls="navbarSupportedContent"
             aria-expanded="false"
-            aria-label="Toggle navigation"
+            aria-label="Apri o chiudi il menu di navigazione"
           >
             <span class="navbar-toggler-icon"></span>
           </button>
@@ -44,13 +44,17 @@
                 <a class="nav-link" href="menu.html">Menu</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                <a class="nav-link" href="facebook.com" rel="noopener noreferrer" aria-label="Visita la nostra pagina Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
               </li>
             </ul>
           </div>
         </div>
       </nav>
+    </header>
 
+    <main>
       <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-indicators">
           <button
@@ -105,77 +109,6 @@
         </button>
       </div>
 
-      <section>
-        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-          <div class="modal-dialog">
-            <div class="modal-content">
-              <div class="modal-header d-flex flex-column align-items-center justify-content-center">
-                <h1 class="modal-title fs-5" id="exampleModalLabel">Ordina online</h1>
-              </div>
-              <div class="modal-body">
-                <form action="#" method="post" id="order-form">
-                  <div class="mb-3">
-                    <label for="email" class="form-label">Email</label>
-                    <input
-                      type="email"
-                      class="form-control"
-                      id="email"
-                      name="email"
-                      placeholder="nome@esempio.it"
-                      autocomplete="email"
-                      required
-                    />
-                  </div>
-
-                  <div class="mb-3">
-                    <label for="nome" class="form-label">Nome e cognome</label>
-                    <input
-                      type="text"
-                      class="form-control"
-                      id="nome"
-                      name="nome"
-                      placeholder="Inserisci nome e cognome"
-                      autocomplete="name"
-                      required
-                    />
-                  </div>
-
-                  <div class="mb-3">
-                    <label for="orario" class="form-label">Data e ora del ritiro</label>
-                    <input type="datetime-local" class="form-control" id="orario" name="orario" required />
-                  </div>
-
-                  <div class="mb-3">
-                    <label for="ordine" class="form-label">Il tuo ordine</label>
-                    <textarea
-                      class="form-control"
-                      id="ordine"
-                      name="ordine"
-                      rows="4"
-                      placeholder="Es. 2 Margherite e 1 Diavola"
-                      required
-                    ></textarea>
-
-                    <div id="ordine-help" class="form-text">
-                      Indica le pizze desiderate e le quantità.
-                      <br />
-                      Questo è un modulo dimostrativo: l'ordine non verrà inviato.
-                    </div>
-                  </div>
-
-                  <button type="submit" class="btn btn-primary">Invia ordine</button>
-                </form>
-              </div>
-              <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </header>
-
-    <main>
       <section class="container-fluid py-5">
         <div class="row">
           <div class="col-md-4 col-12 mt-5 text-center">
@@ -201,7 +134,7 @@
       <section class="container-fluid p-0 mt-3 bg-white">
         <div class="row g-0">
           <div class="col-12 col-md-6 p-5 order-1 order-md-1 d-flex align-items-center justify-content-center flex-column text-center">
-            <h5 class="fw-bolder text-black">Sei un buon gustaio?</h5>
+            <h3 class="fw-bolder text-black">Sei un buon gustaio?</h3>
             <h4 class="fw-light text-secondary">Hai trovato il posto giusto.</h4>
             <p>
               Vieni a trovarci in
@@ -215,7 +148,7 @@
 
         <div class="row g-0">
           <div class="col-12 col-md-6 p-5 order-1 order-md-2 d-flex align-items-center justify-content-center flex-column text-center">
-            <h5 class="fw-bolder text-black">Prova le nostre offerte.</h5>
+            <h3 class="fw-bolder text-black">Prova le nostre offerte.</h3>
             <h4 class="fw-light text-secondary">Sono imperdibili!</h4>
             <p>
               Teglia di margherita a soli
@@ -233,7 +166,7 @@
 
         <div class="row g-0">
           <div class="col-12 col-md-6 p-5 order-1 order-md-1 d-flex align-items-center justify-content-center flex-column text-center">
-            <h5 class="fw-bolder text-black">Prova le nostre pizze tonde.</h5>
+            <h3 class="fw-bolder text-black">Prova le nostre pizze tonde.</h3>
             <h4 class="fw-light text-secondary">
               Chiama subito il
               <strong>+391234567890.</strong>
@@ -273,5 +206,74 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
+
+    <section>
+      <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header d-flex flex-column align-items-center justify-content-center">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">Ordina online</h1>
+            </div>
+            <div class="modal-body">
+              <form action="#" method="post" id="order-form">
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    placeholder="nome@esempio.it"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="nome" class="form-label">Nome e cognome</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nome"
+                    name="nome"
+                    placeholder="Inserisci nome e cognome"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="orario" class="form-label">Data e ora del ritiro</label>
+                  <input type="datetime-local" class="form-control" id="orario" name="orario" required />
+                </div>
+
+                <div class="mb-3">
+                  <label for="ordine" class="form-label">Il tuo ordine</label>
+                  <textarea
+                    class="form-control"
+                    id="ordine"
+                    name="ordine"
+                    rows="4"
+                    placeholder="Es. 2 Margherite e 1 Diavola"
+                    required
+                  ></textarea>
+
+                  <div id="ordine-help" class="form-text">
+                    Indica le pizze desiderate e le quantità.
+                    <br />
+                    Questo è un modulo dimostrativo: l'ordine non verrà inviato.
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Invia ordine</button>
+              </form>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>

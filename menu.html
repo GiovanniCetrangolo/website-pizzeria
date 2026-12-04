@@ -23,7 +23,7 @@
     <header>
       <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">Pizzeria Sasà</a>
+          <a class="navbar-brand" href="index.html">Pizzeria Sasà</a>
           <button
             class="navbar-toggler"
             type="button"
@@ -31,7 +31,7 @@
             data-bs-target="#navbarSupportedContent"
             aria-controls="navbarSupportedContent"
             aria-expanded="false"
-            aria-label="Toggle navigation"
+            aria-label="Apri o chiudi il menu di navigazione"
           >
             <span class="navbar-toggler-icon"></span>
           </button>
@@ -44,7 +44,9 @@
                 <a class="nav-link" href="menu.html">Menu</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="facebook.com"><i class="fa-brands fa-facebook"></i></a>
+                <a class="nav-link" href="facebook.com" aria-label="Visita la nostra pagina Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
               </li>
             </ul>
           </div>
@@ -54,14 +56,14 @@
 
     <main>
       <section class="container py-5">
-        <h2 class="text-center mb-4 mt-4">Menu Pizze Tonde</h2>
+        <h1 class="text-center mb-4 mt-4">Menu Pizze Tonde</h1>
 
         <div class="row g-4">
           <div class="col-12 col-md-6 col-lg-3">
             <div class="card h-100">
               <img src="img/margherita.jpg" class="card-img-top" alt="Pizza Margherita" />
               <div class="card-body text-center">
-                <h5 class="card-title">Margherita</h5>
+                <h2 class="card-title">Margherita</h2>
                 <p class="card-text">Pomodoro, mozzarella, basilico fresco.</p>
                 <span class="price fw-bold">€6.50</span>
               </div>
@@ -72,7 +74,7 @@
             <div class="card h-100">
               <img src="img/diavola.jpg" class="card-img-top" alt="Pizza Diavola" />
               <div class="card-body text-center">
-                <h5 class="card-title">Diavola</h5>
+                <h2 class="card-title">Diavola</h2>
                 <p class="card-text">Pomodoro, mozzarella, salame piccante.</p>
                 <span class="price fw-bold">€8.00</span>
               </div>
@@ -83,7 +85,7 @@
             <div class="card h-100">
               <img src="img/quattro-formaggi.jpg" class="card-img-top" alt="Pizza 4 Formaggi" />
               <div class="card-body text-center">
-                <h5 class="card-title">Quattro Formaggi</h5>
+                <h2 class="card-title">Quattro Formaggi</h2>
                 <p class="card-text">Mozzarella, gorgonzola, fontina, parmigiano.</p>
                 <span class="price fw-bold">€9.00</span>
               </div>
@@ -94,7 +96,7 @@
             <div class="card h-100">
               <img src="img/pizza2.jpg" class="card-img-top" alt="Pizza Capricciosa" />
               <div class="card-body text-center">
-                <h5 class="card-title">Capricciosa</h5>
+                <h2 class="card-title">Capricciosa</h2>
                 <p class="card-text">Pomodoro, mozzarella, prosciutto, funghi, olive.</p>
                 <span class="price fw-bold">€9.50</span>
               </div>
@@ -104,14 +106,14 @@
       </section>
 
       <section class="container py-5">
-        <h2 class="text-center mb-4">Pizza in Teglia</h2>
+        <h1 class="text-center mb-4">Pizza in Teglia</h1>
 
         <div class="row g-4">
           <div class="col-12 col-md-6 col-lg-4">
             <div class="card h-100">
               <img src="img/teglia-margherita.jpg" class="card-img-top" alt="Teglia Margherita" />
               <div class="card-body text-center">
-                <h5 class="card-title">Teglia Margherita</h5>
+                <h2 class="card-title">Teglia Margherita</h2>
                 <p class="card-text">Pomodoro e mozzarella.</p>
                 <span class="price fw-bold">€12.00</span>
               </div>
@@ -122,7 +124,7 @@
             <div class="card h-100">
               <img src="img/teglia-patate.jpg" class="card-img-top" alt="Teglia Patate" />
               <div class="card-body text-center">
-                <h5 class="card-title">Teglia Patate</h5>
+                <h2 class="card-title">Teglia Patate</h2>
                 <p class="card-text">Mozzarella, patate al forno, rosmarino.</p>
                 <span class="price fw-bold">€14.00</span>
               </div>
@@ -133,7 +135,7 @@
             <div class="card h-100">
               <img src="img/teglia-salsiccia.jpg" class="card-img-top" alt="Teglia Salsiccia" />
               <div class="card-body text-center">
-                <h5 class="card-title">Teglia Salsiccia</h5>
+                <h2 class="card-title">Teglia Salsiccia</h2>
                 <p class="card-text">Mozzarella, salsiccia fresca, patate.</p>
                 <span class="price fw-bold">€15.00</span>
               </div>
@@ -147,47 +149,6 @@
           Prepara il tuo ordine
         </button>
       </div>
-
-      <section>
-        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-          <div class="modal-dialog">
-            <div class="modal-content">
-              <div class="modal-header d-flex flex-column align-items-center justify-content-center">
-                <h1 class="modal-title fs-5" id="exampleModalLabel">Ordina online</h1>
-              </div>
-              <div class="modal-body">
-                <form action="" method="post">
-                  <div class="mb-3 text-center">
-                    <label for="email" class="form-label">Email</label>
-                    <input type="email" class="form-control" id="email" aria-describedby="email" />
-                  </div>
-                  <div class="mb-3 text-center">
-                    <label for="nome" class="form-label">Nome e cognome</label>
-                    <input type="text" class="form-control" id="nome" aria-describedby="nome" />
-                  </div>
-                  <div class="mb-3 text-center">
-                    <label for="orario" class="form-label">Data e ora</label>
-                    <input type="datetime-local" class="form-control" id="orario" aria-describedby="data e ora" />
-                  </div>
-                  <div class="mb-3 text-center">
-                    <label for="ordine" class="form-label">Prepara il tuo ordine</label>
-                    <textarea class="form-control" id="ordine" rows="4"></textarea>
-                    <div id="ordine" class="form-text">
-                      Scegli le pizze dal menu o dalle nostre offerte.
-                      <br />
-                      Ti confermiamo l'ordine tramite mail.
-                    </div>
-                  </div>
-                  <button type="submit" class="btn btn-primary">Ordina</button>
-                </form>
-              </div>
-              <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer class="text-bg-dark p-2">
@@ -211,6 +172,76 @@
         </div>
       </div>
     </footer>
+
+    <section>
+      <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header d-flex flex-column align-items-center justify-content-center">
+              <h1 class="modal-title fs-5" id="exampleModalLabel">Ordina online</h1>
+            </div>
+            <div class="modal-body">
+              <form action="#" method="post" id="order-form">
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    placeholder="nome@esempio.it"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="nome" class="form-label">Nome e cognome</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nome"
+                    name="nome"
+                    placeholder="Inserisci nome e cognome"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="orario" class="form-label">Data e ora del ritiro</label>
+                  <input type="datetime-local" class="form-control" id="orario" name="orario" required />
+                </div>
+
+                <div class="mb-3">
+                  <label for="ordine" class="form-label">Il tuo ordine</label>
+                  <textarea
+                    class="form-control"
+                    id="ordine"
+                    name="ordine"
+                    rows="4"
+                    placeholder="Es. 2 Margherite e 1 Diavola"
+                    required
+                  ></textarea>
+
+                  <div id="ordine-help" class="form-text">
+                    Indica le pizze desiderate e le quantità.
+                    <br />
+                    Questo è un modulo dimostrativo: l'ordine non verrà inviato.
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Invia ordine</button>
+              </form>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
